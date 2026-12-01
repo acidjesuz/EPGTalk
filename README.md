@@ -4,7 +4,7 @@
 
 <p align="center">
   <img src="https://img.shields.io/badge/desktop_app-1.4.3-22d3ee?style=flat-square&labelColor=0f1726" alt="Desktop app 1.4.3">
-  <img src="https://img.shields.io/badge/NAS_%2F_Docker-2.1.0-22d3ee?style=flat-square&logo=docker&logoColor=white&labelColor=0f1726" alt="NAS / Docker 2.1.0">
+  <img src="https://img.shields.io/badge/NAS_%2F_Docker-2.1.1-22d3ee?style=flat-square&logo=docker&logoColor=white&labelColor=0f1726" alt="NAS / Docker 2.1.0">
   <img src="https://img.shields.io/badge/price-free-34d399?style=flat-square&labelColor=0f1726" alt="Free">
   <img src="https://img.shields.io/badge/English%20%C2%B7%20Espa%C3%B1ol-a78bfa?style=flat-square&labelColor=0f1726" alt="English and Español">
 </p>
