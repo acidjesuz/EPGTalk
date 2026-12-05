@@ -1,0 +1,31 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//EPGTalk//Team Calendars//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Northwestern Wildcats (NCAAF)
+X-WR-CALDESC:Northwestern Wildcats schedule from EPGTalk. Updates automatic
+ ally.
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VEVENT
+UID:espn-ncaaf-401858530@epgtalk
+DTSTAMP:20261205T174022Z
+DTSTART:20261121T170000Z
+DTEND:20261121T203000Z
+SUMMARY:🏈 Northwestern Wildcats at Minnesota Golden Gophers
+LOCATION:Huntington Bank Stadium\, Minneapolis\, MN
+DESCRIPTION:NCAAF\nTV: FS1\nFinal: Northwestern 17 - Minnesota 20\nFrom EPG
+ Talk
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-ncaaf-401858537@epgtalk
+DTSTAMP:20261205T174022Z
+DTSTART:20261128T173000Z
+DTEND:20261128T210000Z
+SUMMARY:🏈 Illinois Fighting Illini at Northwestern Wildcats
+LOCATION:Ryan Field\, Evanston\, IL
+DESCRIPTION:NCAAF\nTV: BTN\nFinal: Illinois 17 - Northwestern 31\nFrom EPGT
+ alk
+END:VEVENT
+END:VCALENDAR
