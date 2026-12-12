@@ -1,0 +1,22 @@
+{
+ "version": "1.4.3",
+ "notes": "New My SD account page: see every lineup on your Schedules Direct account (even ones their website hides) and delete the ones you don't want. New Start over button, the uninstaller asks if you want to keep your settings, and after Move to my NAS the app no longer says your guide is old.",
+ "notes_es": "Nueva página Mi cuenta SD: ve todos los lineups de tu cuenta de Schedules Direct (incluso los que su sitio web esconde) y borra los que no quieras. Nuevo botón Empezar de nuevo, el desinstalador pregunta si quieres conservar tus ajustes, y después de Pasar a mi NAS la app ya no dice que tu guía está vieja.",
+ "page": "https://epgtalk.com/builder/#whatsnew",
+ "windows": {
+  "url": "https://raw.githubusercontent.com/acidjesuz/EPGTalk/builder-downloads/EPGTalk-Builder-Setup.exe"
+ },
+ "win_setup": {
+  "url": "https://raw.githubusercontent.com/acidjesuz/EPGTalk/builder-downloads/EPGTalk-Builder-Setup.exe",
+  "sha256": "ca708aa0984915fb7c5d0d45ff2647590fdc9f6fd281f0165b3b0c8265671281"
+ },
+ "linux": {
+  "url": "https://raw.githubusercontent.com/acidjesuz/EPGTalk/builder-downloads/epgtalk-builder_1.4.3_all.deb",
+  "sha256": "821ee43e87e6fcce30929df28d0a5838fb8f0cc828efc5c82a1605de21ce3bb9"
+ },
+ "windows_mb": 23,
+ "nas": {
+  "version": "2.1.1",
+  "image": "ghcr.io/acidjesuz/epgtalk-builder"
+ }
+}

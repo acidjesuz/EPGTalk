@@ -1,0 +1,30 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//EPGTalk//Team Calendars//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Pittsburgh Panthers (NCAAF)
+X-WR-CALDESC:Pittsburgh Panthers schedule from EPGTalk. Updates automatical
+ ly.
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VEVENT
+UID:espn-ncaaf-401858306@epgtalk
+DTSTAMP:20261212T174025Z
+DTSTART:20261122T003000Z
+DTEND:20261122T040000Z
+SUMMARY:🏈 Pittsburgh Panthers at Louisville Cardinals
+LOCATION:L&N Federal Credit Union Stadium\, Louisville\, KY
+DESCRIPTION:NCAAF\nTV: ESPN2\nFinal: Pitt 10 - Louisville 42\nFrom EPGTalk
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-ncaaf-401858315@epgtalk
+DTSTAMP:20261212T174025Z
+DTSTART:20261129T003000Z
+DTEND:20261129T040000Z
+SUMMARY:🏈 Pittsburgh Panthers at California Golden Bears
+LOCATION:California Memorial Stadium\, Berkeley\, CA
+DESCRIPTION:NCAAF\nTV: ACC Network\nFinal: Pitt 17 - California 41\nFrom EP
+ GTalk
+END:VEVENT
+END:VCALENDAR
