@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//EPGTalk//Team Calendars//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Notre Dame Fighting Irish (NCAAF)
+X-WR-CALDESC:Notre Dame Fighting Irish schedule from EPGTalk. Updates autom
+ atically.
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VEVENT
+UID:espn-ncaaf-401874320@epgtalk
+DTSTAMP:20261226T114023Z
+DTSTART:20270101T170000Z
+DTEND:20270101T203000Z
+SUMMARY:🏈 Iowa Hawkeyes at Notre Dame Fighting Irish
+LOCATION:AT&T Stadium\, Arlington\, TX
+DESCRIPTION:NCAAF · College Football Playoff Quarterfinal at the Goodyear 
+ Cotton Bowl Classic\nTV: TNT\nFrom EPGTalk
+END:VEVENT
+END:VCALENDAR
